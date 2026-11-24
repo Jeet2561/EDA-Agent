@@ -1,0 +1,608 @@
+customer_id,signup_date,age,country,segment,acquisition_channel,monthly_spend,orders,support_tickets,satisfaction_score,discount_pct,days_since_last_purchase,churned
+C10461,2024-01-23,58,Germany,SMB,Social,148.66,15,3,5,13.9,71,0
+C10404,2023-02-11,,Germany,Consumer,Paid Search,45.95,13,2,4,12.1,8,0
+C10494,2024-01-06,66,Germany,Consumer,Social,164.44,1,4,7,17.7,120,0
+C10246,2024-04-06,45,India,Consumer,Paid Search,49.22,7,5,7,6.2,27,1
+C10540,2025-02-13,46,Canada,Consumer,Paid Search,63.04,11,5,3,11.2,30,1
+C10313,2024-12-09,61,Germany,SMB,Social,499.25,18,2,7,4.2,22,1
+C10367,2024-03-09,49,United States,Consumer,Organic,49.67,8,1,9,9.0,101,0
+C10147,2023-03-26,42,Canada,Consumer,Paid Search,143.33,15,3,7,0,30,0
+C10038,2023-02-22,35,Germany,Consumer,Organic,217.97,10,0,9,15.4,3,0
+C10117,2024-04-05,42,Canada,Consumer,Organic,53.03,4,0,8,7.8,78,0
+C10584,2024-10-07,,France,Consumer,Organic,30.33,10,2,9,13.5,108,0
+C10136,2025-01-28,34,Brazil,Consumer,Organic,88.45,4,4,4,14.0,54,1
+C10202,2024-07-29,32,Germany,Consumer,Referral,116.71,1,5,8,0,22,0
+C10144,2023-09-11,67,Canada,Consumer,Paid Search,159.73,13,4,6,6.1,4,0
+C10028,2024-05-03,19,Brazil,SMB,Paid Search,646.91,7,4,8,3.5,72,0
+C10327,2023-03-30,45,India,Consumer,Referral,185.3,16,2,8,6.2,72,0
+C10469,2024-05-21,37,Canada,Consumer,Referral,,13,1,8,6.8,72,0
+C10354,2024-10-05,27,France,Consumer,Paid Search,177.07,11,2,6,7.2,19,0
+C10517,2024-05-24,25,India,Enterprise,Social,1634.98,22,0,10,8.6,5,0
+C10350,2023-07-05,72,Canada,Consumer,Email,65.48,8,3,10,24.2,7,0
+C10385,2024-05-30,20,India,Consumer,Organic,23.82,9,3,7,12.8,115,0
+C10109,2024-09-12,42,France,Consumer,Social,69.03,0,2,7,6.8,15,0
+C10387,2024-11-20,,India,SMB,Paid Search,869.39,19,2,8,23.0,65,0
+C10417,2023-03-08,56,India,SMB,Paid Search,171.59,18,4,7,6.5,62,0
+C10032,2024-01-20,44,Canada,Consumer,Email,,8,5,6,21.1,90,0
+C10153,2024-10-11,67,Germany,Consumer,Paid Search,273.75,16,3,7,0,3,0
+C10346,2024-03-03,48,Brazil,Consumer,Referral,49.15,12,3,9,10.3,193,1
+C10559,2024-01-20,69,France,Enterprise,Paid Search,2315.74,21,3,6,26.1,68,0
+C10185,2025-05-09,42,Canada,Consumer,Email,100.62,6,5,6,11.7,17,0
+C10371,2023-05-14,57,Brazil,Enterprise,Social,2986.86,14,4,7,5.6,63,0
+C10541,2023-01-05,48,Brazil,SMB,Paid Search,70.1,6,4,7,10.0,56,1
+C10016,2023-06-09,,United States,Consumer,Social,62.45,2,4,8,4.4,15,0
+C10502,2024-10-22,44,France,Consumer,Organic,33.14,6,0,6,6.9,1,0
+C10414,2024-04-15,57,Germany,Consumer,Paid Search,104.34,2,2,10,18.0,57,0
+C10068,2023-08-14,44,Canada,Consumer,Organic,300.89,7,3,6,11.1,7,0
+C10549,2023-02-21,60,France,Consumer,Organic,62.04,17,5,6,8.6,41,0
+C10332,2025-02-18,33,United Kingdom,Enterprise,Social,154.72,10,2,8,13.3,33,0
+C10410,2023-09-03,67,United States,SMB,Organic,,9,2,8,9.3,21,0
+C10420,2023-09-02,40,United Kingdom,SMB,Organic,329.33,24,3,6,12.2,32,0
+C10278,2024-05-16,63,France,Consumer,Referral,59.31,8,4,9,14.0,26,0
+C10207,2023-07-02,51,Canada,SMB,Social,364.6,14,0,5,7.5,157,0
+C10543,2023-06-24,24,Canada,SMB,Paid Search,71.01,30,1,8,7.0,84,0
+C10506,2025-03-28,23,Brazil,Enterprise,Email,692.73,6,3,10,9.1,6,0
+C10163,2025-04-12,23,India,Consumer,Organic,190.39,16,5,8,5.5,2,0
+C10158,2023-01-07,45,Brazil,Consumer,Organic,139.37,13,2,7,4.2,73,0
+C10547,2023-10-12,46,France,Consumer,Organic,49.51,13,0,,22.4,75,0
+C10319,2023-01-15,30,Canada,Consumer,Social,401.13,9,1,5,2.4,3,0
+C10427,2023-08-13,35,United Kingdom,Consumer,Organic,123.01,4,1,10,12.8,132,1
+C10057,2023-04-29,25,Germany,Enterprise,Email,580.33,12,3,9,7.6,42,0
+C10105,2023-02-08,30,Canada,Consumer,Referral,48.37,9,1,,0.4,11,0
+C10230,2023-09-18,49,United States,SMB,Paid Search,100.79,12,1,10,11.4,0,0
+C10377,2025-06-16,35,France,Consumer,Organic,144.14,7,3,8,7.2,286,0
+C10503,2025-03-22,19,Canada,Consumer,Social,126.55,6,0,5,12.1,32,1
+C10422,2024-09-27,58,Brazil,Consumer,Paid Search,23.78,7,1,5,10.0,6,1
+C10466,2025-01-04,66,Canada,Consumer,Paid Search,130.09,3,0,9,1.0,13,0
+C10546,2025-04-13,56,United States,Consumer,Paid Search,154.9,2,6,7,1.1,103,1
+C10487,2024-09-22,48,United States,SMB,Paid Search,238.04,29,2,8,17.0,5,0
+C10243,2024-06-30,65,Brazil,Consumer,Social,56.96,7,6,8,11.9,9,0
+C10342,2023-01-28,69,Canada,Consumer,Paid Search,77.8,12,0,5,11.5,15,1
+C10256,2024-07-25,,France,Consumer,Organic,108.83,15,0,9,11.9,70,0
+C10225,2023-12-28,71,United Kingdom,Consumer,Paid Search,189.0,0,2,6,11.0,9,1
+C10331,2024-01-10,48,United States,Consumer,Organic,104.8,11,4,9,15.5,12,0
+C10577,2023-05-06,61,France,Consumer,Paid Search,45.3,1,1,7,4.5,135,1
+C10446,2023-04-09,70,United Kingdom,SMB,Email,974.31,16,1,4,10.0,21,0
+C10027,2024-07-07,24,Germany,Consumer,Paid Search,50.3,4,0,9,13.8,43,0
+C10174,2023-10-29,71,United States,Consumer,Paid Search,133.56,8,2,8,16.1,4,0
+C10317,2023-03-28,59,Canada,Consumer,Paid Search,78.05,9,2,8,10.9,27,0
+C10178,2024-06-16,48,Germany,Consumer,Referral,146.13,8,1,8,18.3,48,0
+C10530,2025-04-16,52,Brazil,Consumer,Paid Search,207.41,0,6,8,10.8,199,1
+C10233,2024-09-06,46,Brazil,SMB,Organic,171.59,11,4,7,0,28,0
+C10472,2024-03-13,62,United Kingdom,Enterprise,Paid Search,1394.96,21,2,5,11.8,170,0
+C10433,2023-03-15,42,United Kingdom,SMB,Organic,1835.97,13,5,7,5.9,67,0
+C10074,2023-10-17,43,Germany,Consumer,Paid Search,72.89,0,0,7,8.9,5,0
+C10536,2024-05-08,31,United Kingdom,SMB,Organic,695.15,12,1,7,2.8,39,0
+C10552,2025-05-05,33,Canada,Consumer,Email,835.34,9,2,6,21.8,33,0
+C10511,2023-06-09,22,United States,SMB,Organic,562.34,28,2,6,0,44,0
+C10271,2023-03-03,37,United States,SMB,Organic,106.54,16,4,8,10.1,59,0
+C10184,2024-09-07,70,United Kingdom,Consumer,Social,138.72,16,1,6,14.1,23,0
+C10409,2023-09-19,68,Germany,Consumer,Organic,43.93,4,2,6,6.9,1,1
+C10059,2023-01-22,22,Canada,SMB,Social,4639.61,22,4,9,16.0,12,0
+C10491,2023-09-13,36,Canada,Consumer,Paid Search,132.77,5,0,7,3.1,10,0
+C10344,2023-03-20,51,Germany,Consumer,Paid Search,33.95,8,0,8,16.4,20,0
+C10321,2025-03-21,59,United States,Enterprise,Organic,1933.32,23,2,8,11.2,5,0
+C10324,2023-12-09,58,United Kingdom,Consumer,Paid Search,347.62,17,3,8,9.0,84,0
+C10183,2024-12-06,24,Germany,SMB,Social,216.51,21,4,,8.0,57,0
+C10261,2024-01-30,31,Canada,Consumer,Organic,31.35,0,0,5,7.8,75,0
+C10245,2023-12-12,45,United Kingdom,Consumer,Social,119.63,9,1,8,15.3,20,0
+C10216,2023-03-06,67,Canada,Consumer,Social,155.59,3,2,,2.2,18,0
+C10438,2023-08-27,37,France,Consumer,Organic,102.92,14,3,9,23.2,29,0
+C10316,2023-11-07,44,Germany,Consumer,Paid Search,110.06,11,0,8,1.1,18,0
+C10526,2023-01-17,38,Germany,Enterprise,Referral,2674.14,23,0,6,4.8,29,0
+C10276,2023-10-08,28,Canada,Enterprise,Email,1558.53,21,5,6,7.4,46,0
+C10025,2023-04-20,68,Brazil,SMB,Referral,289.18,23,1,8,12.6,103,0
+C10232,2023-05-22,61,Canada,Consumer,Paid Search,48.97,11,0,9,15.9,84,0
+C10300,2023-01-01,67,Brazil,Consumer,Social,53.5,2,1,6,8.8,62,0
+C10305,2024-04-21,,Brazil,SMB,Referral,134.08,16,0,9,15.7,87,0
+C10056,2024-08-21,43,Canada,Consumer,Social,48.07,20,2,4,5.1,13,1
+C10022,2023-05-08,65,Germany,Consumer,Social,210.13,5,0,6,2.6,11,0
+C10482,2023-09-13,62,Germany,SMB,Social,483.82,24,7,8,3.1,17,0
+C10286,2024-10-06,52,United States,Consumer,Paid Search,243.42,2,0,8,10.5,51,0
+C10191,2023-07-15,20,Brazil,Enterprise,Referral,1865.0,17,5,7,14.1,26,0
+C10528,2025-02-08,58,United States,Enterprise,Paid Search,947.88,21,2,6,13.4,33,0
+C10478,2024-02-14,48,Canada,Consumer,Email,45.58,0,3,7,10.4,72,0
+C10181,2024-05-11,67,Brazil,Consumer,Paid Search,87.54,17,3,9,15.4,28,0
+C10582,2023-01-16,36,United Kingdom,Consumer,Organic,45.9,2,1,5,17.0,24,0
+C10161,2023-05-03,24,France,Consumer,Organic,25.19,12,0,10,14.3,21,0
+C10197,2024-03-24,58,United Kingdom,SMB,Paid Search,121.56,13,3,8,15.6,33,0
+C10124,2025-05-28,25,Germany,SMB,Paid Search,524.93,15,6,,5.8,43,0
+C10343,2024-12-03,49,Brazil,Consumer,Organic,,12,2,6,9.1,33,0
+C10507,2024-12-11,45,France,Consumer,Paid Search,116.15,17,5,8,7.7,43,0
+C10358,2023-08-29,60,Canada,Consumer,Organic,67.6,3,0,8,13.8,42,1
+C10454,2023-07-20,28,United Kingdom,Consumer,Social,67.17,2,3,7,4.1,20,0
+C10464,2023-03-31,38,United Kingdom,Consumer,Paid Search,235.47,19,0,5,12.0,15,1
+C10384,2025-03-31,49,France,Consumer,Organic,114.03,8,4,5,7.3,137,0
+C10066,2025-02-19,38,United Kingdom,Consumer,Organic,175.38,9,3,7,8.8,74,0
+C10001,2024-12-15,46,Brazil,SMB,Referral,259.15,22,1,8,12.7,103,0
+C10199,2023-11-18,19,United States,Consumer,Organic,172.59,8,0,3,3.3,60,0
+C10075,2023-12-25,38,India,Consumer,Social,63.13,12,1,5,19.7,92,0
+C10123,2024-12-14,33,India,Consumer,Organic,23.23,24,5,7,9.6,28,0
+C10413,2024-02-09,63,United States,Consumer,Organic,52.14,3,1,5,15.0,173,1
+C10525,2025-05-27,27,France,SMB,Email,484.46,15,1,7,6.5,65,0
+C10424,2024-06-14,56,Germany,Consumer,Email,104.4,8,5,7,10.1,23,0
+C10040,2023-01-03,45,India,Consumer,Organic,74.2,6,3,6,0.5,33,0
+C10486,2025-05-28,26,India,Consumer,Referral,54.04,7,2,6,5.9,141,0
+C10187,2024-07-01,59,Canada,Consumer,Organic,125.42,14,0,8,7.9,5,0
+C10488,2024-04-26,44,Canada,Consumer,Organic,68.18,13,0,,31.9,58,0
+C10484,2024-11-24,53,France,Consumer,Paid Search,123.2,0,0,7,0,66,0
+C10349,2025-04-19,56,India,Consumer,Organic,158.49,4,0,8,21.3,0,0
+C10334,2024-03-06,47,United Kingdom,SMB,Paid Search,330.72,9,0,7,3.1,60,0
+C10173,2024-03-20,29,Canada,Consumer,Organic,40.38,14,1,4,5.7,42,0
+C10209,2023-08-18,66,Canada,SMB,Paid Search,418.54,6,1,6,0.9,2,0
+C10168,2023-05-14,40,India,Consumer,Organic,149.94,15,2,9,5.0,103,0
+C10432,2024-03-12,47,India,Consumer,Social,79.95,9,0,6,14.0,14,0
+C10015,2023-05-16,41,United Kingdom,Consumer,Paid Search,71.52,12,0,4,0,58,1
+C10283,2024-07-10,70,France,Consumer,Referral,41.75,1,2,9,15.5,15,0
+C10402,2024-12-29,46,France,SMB,Organic,305.06,12,3,6,6.5,27,0
+C10557,2025-03-15,51,Germany,Consumer,Referral,188.73,9,2,6,34.0,12,0
+C10437,2023-07-29,44,France,Consumer,Email,38.46,2,2,9,8.6,19,0
+C10544,2024-08-20,48,United Kingdom,Consumer,Email,45.6,12,4,9,0,55,0
+C10033,2025-04-22,50,United States,SMB,Referral,773.53,15,0,7,0,17,0
+C10285,2023-04-06,68,Germany,SMB,Email,224.5,15,2,5,14.9,19,1
+C10272,2024-12-27,,France,Consumer,Paid Search,203.68,5,1,8,28.3,45,0
+C10152,2024-08-24,23,Brazil,SMB,Organic,272.84,14,0,6,14.3,56,0
+C10167,2024-01-03,56,Brazil,Consumer,Social,266.74,4,1,10,9.9,37,0
+C10009,2023-03-07,40,United States,Consumer,Organic,93.88,7,1,7,11.7,22,0
+C10026,2024-05-31,46,India,Enterprise,Referral,2485.81,24,0,6,11.9,15,0
+C10505,2024-09-22,40,Germany,Enterprise,Paid Search,1267.56,9,1,7,7.4,60,0
+C10221,2025-05-29,,United States,SMB,Referral,134.06,15,6,8,12.3,1,0
+C10044,2024-06-10,71,Brazil,Consumer,Paid Search,92.17,10,3,7,1.2,78,0
+C10567,2023-06-12,33,United States,Consumer,Referral,214.32,9,0,8,0.4,14,0
+C10585,2025-05-19,41,Canada,Consumer,Referral,89.11,8,3,6,10.9,4,0
+C10292,2025-02-26,25,Brazil,Consumer,Paid Search,106.68,6,0,7,2.7,0,0
+C10282,2023-12-10,55,,Consumer,Social,54.72,8,1,6,21.6,178,1
+C10146,2023-04-12,59,Brazil,Enterprise,Organic,1976.02,25,4,7,11.1,174,1
+C10014,2024-06-19,39,Canada,Consumer,Paid Search,,7,0,5,17.4,19,0
+C10368,2025-04-11,62,Canada,Consumer,Paid Search,163.17,13,1,8,10.3,5,0
+C10564,2023-04-13,56,Germany,Consumer,Organic,83.02,0,4,,15.5,30,1
+C10459,2023-07-16,,United Kingdom,Consumer,Referral,377.82,14,4,8,12.4,7,1
+C10348,2025-03-12,26,United States,Consumer,Social,153.27,11,1,7,13.5,102,0
+C10122,2023-10-09,53,United States,Consumer,Paid Search,248.12,12,0,8,13.0,8,0
+C10070,2023-03-22,44,India,Consumer,Paid Search,20.84,15,3,6,10.1,82,0
+C10434,2024-02-18,44,Brazil,Consumer,Paid Search,374.11,16,2,10,9.8,110,0
+C10397,2025-01-04,70,United Kingdom,Consumer,Referral,86.79,4,3,7,3.6,27,1
+C10155,2024-05-23,48,India,Consumer,Social,817.86,10,1,,21.1,123,0
+C10003,2024-09-15,59,Canada,Consumer,Social,21.95,11,3,9,10.3,44,0
+C10468,2023-10-31,72,United Kingdom,Consumer,Referral,31.92,10,3,7,0,96,1
+C10476,2024-07-11,29,India,Enterprise,Organic,229.63,22,2,9,8.2,83,0
+C10094,2024-05-10,48,United Kingdom,SMB,Paid Search,138.28,13,5,7,0,203,1
+C10512,2023-05-09,66,India,Enterprise,Paid Search,473.27,17,3,7,2.0,101,0
+C10574,2023-02-06,50,Canada,Consumer,Organic,87.09,3,2,9,0,1,1
+C10447,2024-02-16,60,Germany,Consumer,Organic,60.78,5,2,8,1.7,25,1
+C10570,2024-05-23,31,Canada,SMB,Social,758.29,11,2,6,4.9,8,1
+C10257,2025-01-19,48,India,Consumer,Paid Search,,14,0,8,12.7,19,0
+C10049,2024-12-10,44,Germany,Consumer,Paid Search,,15,0,6,15.2,69,0
+C10351,2024-04-12,57,United States,Consumer,Paid Search,1873.31,10,0,3,22.2,30,0
+C10542,2024-05-20,58,India,Consumer,Referral,41.38,14,1,5,0,101,0
+C10565,2023-12-30,27,India,Enterprise,Paid Search,966.65,14,7,5,21.7,38,0
+C10538,2023-02-04,51,France,SMB,Organic,200.69,7,0,9,8.4,27,0
+C10298,2023-06-12,49,India,Consumer,Organic,69.84,11,0,7,3.7,85,0
+C10580,2024-01-24,30,United States,Consumer,Organic,124.47,7,1,7,0,132,0
+C10095,2024-01-29,58,United States,Consumer,Organic,56.33,14,2,8,5.3,5,0
+C10097,2024-09-30,62,Germany,SMB,Referral,368.86,21,3,9,10.3,25,0
+C10393,2023-12-12,46,United States,Enterprise,Referral,630.44,10,1,10,10.5,80,0
+C10392,2023-05-13,,United States,SMB,Social,136.78,22,3,8,10.8,12,1
+C10251,2023-10-24,26,United States,Consumer,Organic,126.72,6,4,7,12.3,2,0
+C10483,2025-05-15,24,France,Enterprise,Referral,,17,3,7,9.7,18,0
+C10312,2025-05-05,32,India,Consumer,Social,110.64,9,1,5,0,45,0
+C10186,2025-04-04,70,United Kingdom,Consumer,Referral,151.84,6,3,9,12.3,19,0
+C10088,2024-10-27,36,Germany,Consumer,Paid Search,62.04,7,0,6,16.9,16,0
+C10171,2024-12-10,23,Germany,Consumer,Organic,38.85,7,1,6,13.8,10,0
+C10391,2024-12-02,40,United Kingdom,Consumer,Paid Search,133.5,15,0,6,15.6,155,0
+C10093,2023-03-25,21,Brazil,Consumer,Referral,60.95,0,0,10,13.8,43,0
+C10374,2024-02-23,,United Kingdom,SMB,Paid Search,183.48,16,4,8,7.3,63,0
+C10045,2024-12-27,29,India,Enterprise,Referral,963.65,18,1,9,7.7,9,0
+C10089,2023-06-26,64,Brazil,Consumer,Organic,79.48,3,0,7,16.9,3,0
+C10166,2023-04-13,34,United Kingdom,Consumer,Email,107.89,13,0,10,19.1,13,0
+C10238,2023-03-19,54,Canada,Consumer,Referral,213.08,0,5,7,27.9,63,0
+C10442,2024-01-13,23,Brazil,Consumer,Paid Search,151.0,9,0,8,15.1,2,1
+C10260,2025-03-31,,Brazil,SMB,Organic,,22,1,5,19.1,95,0
+C10175,2024-01-26,42,United Kingdom,Consumer,Paid Search,77.59,12,0,8,19.8,5,0
+C10264,2023-06-08,25,India,Consumer,Email,38.19,11,3,6,8.5,91,0
+C10431,2023-08-13,31,Canada,SMB,Organic,298.43,18,4,6,13.9,101,0
+C10177,2023-06-21,32,United Kingdom,SMB,Email,474.35,1,4,2,20.5,54,0
+C10436,2024-03-11,62,Germany,SMB,Organic,1049.58,15,0,5,6.3,1,1
+C10445,2024-02-04,63,Canada,SMB,Referral,255.38,27,2,7,0,25,0
+C10227,2024-02-20,57,United Kingdom,Consumer,Paid Search,38.07,1,2,7,18.1,8,0
+C10111,2023-11-12,65,France,Consumer,Social,37.21,5,0,10,16.5,235,0
+C10527,2023-06-16,53,United Kingdom,Consumer,Paid Search,76.91,3,0,6,2.9,152,0
+C10182,2024-01-05,64,United States,Consumer,Paid Search,49.97,2,2,9,6.1,15,0
+C10338,2024-07-18,26,,SMB,Organic,223.78,20,0,8,12.3,56,0
+C10304,2025-01-18,34,India,Consumer,Paid Search,117.49,15,1,8,11.4,36,0
+C10248,2024-07-15,47,India,Enterprise,Email,1224.31,7,3,8,5.8,56,0
+C10054,2025-01-19,27,United States,SMB,Paid Search,167.32,16,0,8,17.4,195,0
+C10554,2024-01-04,32,Canada,Consumer,Email,119.18,16,1,10,7.9,62,0
+C10521,2024-12-20,66,India,Consumer,Paid Search,81.93,11,2,5,12.9,21,1
+C10453,2025-02-17,28,India,Consumer,Social,35.77,14,0,9,6.5,9,0
+C10081,2024-03-09,26,Canada,Consumer,Social,127.31,11,3,6,3.5,3,0
+C10133,2024-01-04,,United States,Consumer,Referral,220.3,6,1,7,0.8,24,0
+C10336,2024-03-27,35,Germany,Consumer,Paid Search,70.8,5,0,,10.5,32,0
+C10079,2024-06-12,26,United States,Consumer,Social,30.9,6,6,,17.0,160,1
+C10090,2023-07-25,69,India,SMB,Organic,151.99,9,1,8,14.1,365,0
+C10363,2023-11-23,72,Brazil,SMB,Paid Search,1119.56,19,0,,15.0,63,0
+C10588,2024-06-24,70,United States,Consumer,Referral,32.94,1,1,7,24.2,19,0
+C10281,2023-11-28,63,France,Consumer,Organic,150.94,13,4,9,16.9,55,0
+C10198,2025-05-14,29,Canada,Consumer,Organic,81.27,0,3,7,1.5,109,0
+C10296,2023-11-14,62,France,Enterprise,Organic,2192.34,2,3,9,22.7,16,0
+C10100,2024-12-18,26,United Kingdom,SMB,Organic,172.68,11,3,8,18.9,51,0
+C10307,2024-06-01,23,France,Consumer,Organic,146.25,11,3,7,10.1,6,0
+C10061,2023-04-22,47,Germany,Consumer,Paid Search,91.93,18,3,8,4.7,33,0
+C10594,2023-02-12,71,United Kingdom,Consumer,Email,133.61,5,6,7,16.9,9,0
+C10194,2024-03-06,61,Canada,SMB,Organic,126.56,10,0,4,18.3,39,0
+C10318,2025-03-17,,Germany,Consumer,Organic,237.94,0,2,8,8.2,47,0
+C10504,2024-07-11,37,Brazil,Consumer,Organic,57.12,3,3,6,26.4,63,0
+C10083,2023-03-11,41,United States,Consumer,Paid Search,36.63,14,3,7,7.3,23,0
+C10366,2025-04-06,39,India,Consumer,Organic,53.77,0,4,7,18.3,8,0
+C10411,2023-09-10,67,India,Consumer,Social,112.92,5,4,9,16.0,12,0
+C10108,2023-08-30,22,Canada,Consumer,Paid Search,120.62,12,4,10,4.2,80,0
+C10550,2023-07-30,29,Canada,SMB,Organic,521.5,15,4,7,7.9,38,0
+C10293,2023-01-24,55,Canada,Consumer,Social,188.82,9,3,7,19.4,81,0
+C10560,2023-05-24,58,France,Enterprise,Organic,1268.94,7,0,7,9.4,102,0
+C10035,2025-01-07,45,United Kingdom,Consumer,Organic,80.64,4,0,4,11.7,5,0
+C10523,2025-02-10,38,France,Consumer,Paid Search,47.84,2,3,,7.2,65,0
+C10229,2024-09-09,53,France,Consumer,Social,203.66,2,1,9,13.3,14,0
+C10345,2024-06-14,37,United Kingdom,Consumer,Organic,64.57,0,5,8,13.4,13,0
+C10460,2025-03-19,21,United States,Consumer,Social,33.16,16,2,10,10.0,147,0
+C10000,2023-09-08,33,United States,SMB,Social,577.45,15,1,8,13.8,50,0
+C10223,2024-06-10,27,Canada,Enterprise,Organic,1022.5,25,1,9,8.7,36,0
+C10121,2025-04-17,61,,Consumer,Referral,28.45,11,2,7,18.6,3,0
+C10566,2025-05-29,69,Germany,SMB,Paid Search,197.21,14,1,7,3.0,59,0
+C10522,2023-01-24,67,United States,Consumer,Organic,112.52,6,1,8,14.0,19,0
+C10489,2024-02-09,45,Germany,Consumer,Organic,52.97,0,2,7,18.3,43,0
+C10157,2023-03-12,48,United States,SMB,Email,253.98,11,2,6,22.8,73,0
+C10498,2023-08-14,37,Germany,SMB,Organic,537.46,17,2,7,13.0,8,0
+C10237,2024-08-23,20,Canada,SMB,Paid Search,311.45,9,4,8,21.7,88,0
+C10023,2024-03-16,69,Germany,SMB,Organic,414.31,10,2,7,18.7,127,0
+C10269,2025-04-02,47,India,Enterprise,Referral,1406.07,20,1,7,7.3,71,0
+C10553,2024-06-14,68,Canada,Consumer,Paid Search,329.65,11,0,7,19.4,56,0
+C10001,2024-12-15,46,Brazil,SMB,Referral,259.15,22,1,8,12.7,103,0
+C10471,2024-12-27,38,Brazil,Consumer,Organic,,14,4,7,14.8,13,0
+C10311,2023-12-12,62,Brazil,SMB,Organic,414.49,8,1,7,10.1,5,0
+C10378,2024-04-26,35,United Kingdom,Consumer,Organic,42.04,17,5,5,11.2,247,0
+C10141,2024-08-09,26,India,SMB,Paid Search,181.6,24,2,7,0,32,0
+C10291,2025-04-29,38,United Kingdom,Consumer,Paid Search,54.0,16,4,8,0,32,1
+C10196,2023-09-20,60,Canada,Consumer,Organic,55.59,11,2,8,12.4,88,0
+C10539,2023-05-06,19,United Kingdom,Consumer,Referral,59.48,11,0,6,8.4,50,0
+C10270,2023-04-24,38,,Consumer,Social,80.29,9,4,8,19.2,16,0
+C10134,2023-04-11,35,France,Enterprise,Organic,323.27,8,1,7,17.7,34,0
+C10599,2023-03-10,50,United Kingdom,SMB,Organic,347.12,19,4,7,17.8,48,0
+C10143,2024-12-21,37,India,Consumer,Organic,61.68,18,0,7,8.2,180,0
+C10110,2024-06-01,31,United States,Consumer,Referral,93.5,4,4,8,14.2,48,0
+C10052,2024-03-10,63,Germany,Enterprise,Social,637.76,12,2,5,7.0,270,1
+C10078,2023-07-18,42,France,SMB,Email,508.35,7,3,7,2.9,29,0
+C10356,2023-06-18,50,Germany,SMB,Referral,285.97,9,4,6,7.6,44,0
+C10455,2023-09-19,,Brazil,Consumer,Paid Search,86.8,4,0,5,0,73,0
+C10130,2024-03-26,40,Brazil,SMB,Referral,206.41,12,0,6,20.0,65,0
+C10398,2024-03-05,44,India,SMB,Email,233.12,22,0,6,8.5,28,0
+C10188,2023-08-17,66,United States,Consumer,Organic,173.7,12,0,6,7.0,6,1
+C10156,2023-06-03,30,Germany,Consumer,Paid Search,168.63,7,0,6,17.5,70,0
+C10218,2024-10-23,51,Germany,Enterprise,Organic,674.84,13,1,9,17.9,46,0
+C10440,2025-06-19,50,Germany,Consumer,Email,76.55,7,0,8,5.7,66,0
+C10593,2024-01-24,39,Canada,Consumer,Social,73.94,0,0,8,14.4,22,0
+C10598,2024-10-03,21,Canada,SMB,Referral,161.32,19,1,8,18.4,36,0
+C10481,2025-01-29,62,United Kingdom,SMB,Paid Search,975.21,7,0,6,11.5,0,0
+C10176,2024-07-02,62,India,Consumer,Paid Search,185.24,13,0,10,18.2,68,0
+C10596,2024-03-31,52,India,Enterprise,Paid Search,512.77,25,0,8,9.3,120,0
+C10179,2024-11-01,50,France,SMB,Organic,372.68,19,3,5,3.8,28,0
+C10006,2024-10-18,40,Brazil,SMB,Organic,148.71,2,3,8,7.2,38,0
+C10080,2023-01-29,39,United States,Consumer,Paid Search,,11,3,8,1.5,8,0
+C10239,2023-12-31,28,United Kingdom,Consumer,Referral,121.03,21,4,7,11.0,107,0
+C10031,2023-05-10,49,India,SMB,Organic,493.58,18,5,7,6.8,51,0
+C10595,2024-11-13,36,United States,Consumer,Email,,13,0,10,13.6,176,0
+C10467,2023-11-17,43,Germany,Consumer,Organic,29.69,17,0,6,17.0,62,0
+C10456,2024-11-28,28,Germany,SMB,Social,160.72,27,1,10,11.9,56,0
+C10275,2024-03-16,68,India,SMB,Email,632.58,3,0,8,15.1,116,0
+C10518,2024-04-16,35,United Kingdom,Consumer,Social,143.82,20,0,9,9.6,24,0
+C10102,2023-08-01,63,Brazil,Enterprise,Organic,1537.26,8,5,7,5.6,7,0
+C10096,2024-04-26,37,Brazil,Consumer,Social,111.09,0,3,7,0,25,0
+C10386,2023-08-05,30,Brazil,Enterprise,Referral,483.62,15,2,7,11.7,58,0
+C10473,2024-10-09,60,Canada,SMB,Paid Search,300.79,19,2,5,0,14,0
+C10034,2023-10-13,47,Brazil,SMB,Email,187.68,12,0,10,13.4,11,0
+C10578,2024-07-08,51,Germany,Consumer,Organic,43.27,0,4,6,11.2,133,0
+C10076,2023-11-13,30,Germany,Consumer,Organic,182.53,8,0,8,11.0,19,0
+C10091,2024-06-13,41,France,SMB,Paid Search,367.64,17,1,4,10.7,97,0
+C10213,2024-09-28,34,Canada,Consumer,Social,,3,1,9,4.1,25,0
+C10162,2025-05-25,47,United States,Enterprise,Email,1263.64,19,2,7,7.6,3,0
+C10005,2025-02-12,22,India,Enterprise,Paid Search,1769.36,21,4,6,7.1,49,0
+C10396,2025-02-11,45,Germany,Consumer,Paid Search,53.45,13,4,6,13.4,89,0
+C10340,2024-03-30,66,United States,SMB,Organic,95.15,23,1,8,8.7,48,0
+C10510,2023-05-31,42,Brazil,SMB,Organic,188.38,28,2,5,17.0,34,1
+C10069,2023-03-21,39,France,SMB,Organic,390.08,15,0,7,12.0,21,0
+C10169,2025-01-19,46,United Kingdom,Consumer,Email,103.97,17,1,9,5.7,13,0
+C10373,2025-03-02,48,Canada,Consumer,Paid Search,174.87,8,3,10,6.7,17,0
+C10364,2023-02-07,31,France,Consumer,Paid Search,,7,5,7,7.3,105,0
+C10450,2023-11-22,,Germany,Consumer,Organic,148.22,11,0,7,22.3,23,0
+C10128,2024-07-21,24,United States,Consumer,Organic,140.34,8,1,5,17.3,70,0
+C10477,2024-12-05,25,India,Consumer,Paid Search,102.77,11,2,8,7.2,7,0
+C10265,2024-12-20,55,Brazil,Consumer,Referral,126.03,6,1,8,4.6,83,0
+C10568,2025-02-06,23,United States,Consumer,Organic,76.59,7,1,7,14.0,32,0
+C10586,2025-03-18,42,United States,Consumer,Paid Search,62.29,4,0,,9.4,9,1
+C10520,2025-06-14,48,United States,Consumer,Organic,113.56,0,2,7,7.9,10,0
+C10328,2024-03-03,21,,Consumer,Referral,32.26,8,1,5,9.4,87,0
+C10148,2025-04-16,26,United States,Consumer,Social,218.09,9,2,5,18.6,5,0
+C10399,2023-07-22,38,Canada,SMB,Paid Search,117.47,9,4,8,5.2,42,0
+C10084,2025-03-05,48,United Kingdom,Consumer,Organic,,0,4,7,11.3,57,0
+C10415,2023-07-01,72,India,Consumer,Paid Search,227.9,14,2,9,8.0,13,1
+C10430,2023-06-21,51,Canada,Consumer,Social,29.42,8,0,6,10.5,68,0
+C10314,2023-04-22,28,United Kingdom,Consumer,Social,92.05,5,1,,12.9,1,1
+C10463,2023-03-25,41,Canada,Consumer,Social,26.3,24,0,9,0,72,0
+C10509,2024-07-18,45,United Kingdom,Consumer,Referral,16.04,11,2,9,8.4,26,1
+C10493,2023-01-01,22,United States,Consumer,Organic,110.65,6,3,6,6.4,15,0
+C10150,2023-05-24,34,France,Consumer,Organic,64.78,0,1,5,3.4,64,0
+C10222,2024-07-06,49,India,Consumer,Referral,103.98,0,4,,3.6,7,0
+C10060,2024-07-07,35,United Kingdom,SMB,Email,465.12,19,1,5,20.6,48,1
+C10151,2025-03-23,34,United States,Consumer,Referral,84.46,0,2,3,7.6,238,0
+C10004,2024-08-03,64,United Kingdom,Consumer,Email,46.66,0,4,6,12.4,15,0
+C10204,2023-07-15,64,,Consumer,Referral,40.39,16,3,7,7.8,122,0
+C10214,2025-03-02,53,United Kingdom,Enterprise,Email,1214.78,19,4,8,21.4,99,0
+C10280,2023-05-26,48,United States,Consumer,Social,166.26,7,1,8,0,65,0
+C10071,2024-11-02,23,United Kingdom,Consumer,Social,82.76,8,0,9,6.9,55,0
+C10249,2023-01-01,52,United Kingdom,Consumer,Organic,61.23,21,2,,8.4,0,0
+C10268,2025-01-23,52,,SMB,Paid Search,235.93,17,0,8,9.6,61,0
+C10320,2024-11-25,44,Brazil,Consumer,Email,93.77,13,0,7,1.7,22,0
+C10087,2023-05-27,57,United Kingdom,SMB,Email,455.68,20,3,6,5.8,164,1
+C10591,2023-05-10,21,France,Consumer,Social,88.05,3,3,9,18.8,15,0
+C10357,2023-12-28,68,France,Consumer,Social,186.18,9,2,8,5.5,74,1
+C10019,2024-02-26,70,Germany,SMB,Referral,654.21,17,3,7,4.4,2,0
+C10058,2024-01-15,32,Germany,Enterprise,Organic,306.81,18,1,6,2.9,209,0
+C10558,2023-04-11,35,France,SMB,Paid Search,1023.62,19,4,9,2.1,8,0
+C10101,2023-11-18,30,France,Enterprise,Paid Search,998.97,8,1,9,3.2,89,0
+C10085,2024-01-31,40,France,Consumer,Social,242.54,0,2,4,9.5,71,1
+C10571,2023-02-22,57,United States,Consumer,Paid Search,89.02,10,0,8,4.9,24,0
+C10562,2024-10-17,28,United Kingdom,Consumer,Referral,61.59,8,2,5,12.0,6,1
+C10082,2023-09-04,55,United States,Consumer,Social,64.42,21,4,9,14.5,38,0
+C10006,2024-10-18,40,Brazil,SMB,Organic,148.71,2,3,8,7.2,38,0
+C10065,2023-04-21,41,France,Consumer,Organic,156.27,8,0,,0,201,0
+C10449,2024-05-30,56,Canada,Consumer,Social,49.09,3,2,8,12.8,37,0
+C10490,2023-05-15,,Brazil,Enterprise,Referral,582.55,26,2,10,15.2,30,0
+C10462,2024-12-03,61,Germany,SMB,Paid Search,748.84,16,2,5,0,21,0
+C10053,2025-02-02,50,United States,SMB,Email,477.09,18,0,8,15.9,77,0
+C10041,2023-06-02,36,India,Consumer,Organic,49.63,7,0,7,14.5,64,0
+C10284,2023-02-03,61,United States,SMB,Organic,398.55,15,2,10,25.1,9,0
+C10263,2024-04-08,47,Germany,Enterprise,Paid Search,532.65,20,2,7,10.5,228,1
+C10000,2023-09-08,33,United States,SMB,Social,577.45,15,1,8,13.8,50,0
+C10362,2025-04-23,66,United Kingdom,Consumer,Social,165.67,0,0,9,0,150,0
+C10236,2024-07-26,23,France,Consumer,Paid Search,85.46,13,3,7,19.7,86,0
+C10381,2025-01-19,65,,SMB,Paid Search,511.47,19,0,5,8.2,5,0
+C10120,2023-12-12,35,Canada,Consumer,Email,150.95,6,0,5,13.8,23,1
+C10592,2023-12-30,47,United States,SMB,Social,10509.94,16,0,7,0.1,72,0
+C10515,2025-01-29,51,United States,SMB,Paid Search,124.39,11,3,8,6.4,9,0
+C10255,2024-12-08,49,United States,Consumer,Paid Search,,8,0,5,11.0,22,0
+C10428,2024-01-17,61,United Kingdom,Consumer,Paid Search,39.17,10,0,5,15.5,6,0
+C10403,2024-06-01,27,Brazil,Enterprise,Organic,1066.07,24,1,5,9.0,33,1
+C10406,2024-10-01,61,Germany,SMB,Organic,400.71,21,1,,14.0,32,0
+C10107,2025-05-26,59,United Kingdom,SMB,Organic,326.03,15,1,8,15.8,15,0
+C10353,2024-05-26,36,Brazil,Consumer,Paid Search,300.2,0,0,8,0,24,0
+C10137,2023-07-30,36,United States,Consumer,Social,370.07,10,2,8,7.8,21,0
+C10002,2025-06-01,42,Brazil,Consumer,Social,113.82,12,2,7,13.8,14,0
+C10444,2025-01-29,44,Germany,Consumer,Organic,27.59,12,2,6,12.6,68,0
+C10306,2023-12-28,70,Canada,Consumer,Paid Search,64.56,5,0,6,22.6,16,0
+C10514,2024-08-01,21,United States,Consumer,Email,119.28,13,2,7,10.7,24,0
+C10508,2025-02-05,33,Brazil,Consumer,Social,114.29,27,2,9,12.0,173,0
+C10164,2023-07-11,36,United Kingdom,SMB,Paid Search,214.04,10,3,8,13.1,8,0
+C10018,2023-08-04,62,United States,Enterprise,Referral,805.75,19,0,5,16.4,9,0
+C10587,2025-03-13,56,Brazil,Consumer,Social,61.49,6,1,7,0.9,170,0
+C10172,2023-06-16,47,Brazil,Consumer,Social,60.76,10,1,8,17.0,72,0
+C10581,2024-03-20,46,Canada,Consumer,Referral,366.48,0,0,8,8.6,258,0
+C10412,2025-04-12,48,France,Enterprise,Organic,1350.26,29,3,7,16.3,62,0
+C10210,2025-03-10,47,United Kingdom,SMB,Social,611.48,17,0,5,3.7,183,1
+C10129,2023-03-06,29,Germany,Consumer,Paid Search,74.95,5,2,7,16.3,53,0
+C10252,2023-08-11,40,United Kingdom,Consumer,Organic,56.13,2,2,7,9.3,4,0
+C10030,2023-10-12,67,Brazil,Consumer,Referral,202.85,11,0,7,8.7,166,1
+C10119,2023-11-24,32,France,Enterprise,Social,860.11,13,1,8,15.3,150,0
+C10389,2025-05-17,64,United States,Consumer,Organic,74.63,0,2,6,0,2,0
+C10290,2025-03-25,41,Germany,Consumer,Referral,151.05,2,3,8,19.2,11,0
+C10535,2024-05-10,58,Germany,Consumer,Email,87.81,13,4,,9.1,78,0
+C10569,2025-04-13,52,Canada,Consumer,Organic,130.16,0,0,7,6.9,91,0
+C10242,2023-07-04,55,France,Consumer,Organic,32.23,8,3,7,16.1,31,0
+C10555,2023-10-10,38,France,SMB,Paid Search,140.86,13,0,,19.7,45,0
+C10206,2023-05-17,27,Germany,Consumer,Paid Search,61.46,7,0,6,0,68,0
+C10072,2023-12-27,51,Germany,Consumer,Social,35.18,13,2,7,20.8,208,1
+C10563,2023-05-05,38,France,SMB,Paid Search,428.58,12,0,6,6.0,55,0
+C10127,2024-12-31,23,Germany,SMB,Referral,609.76,16,0,7,11.4,20,0
+C10303,2024-05-13,61,United States,Consumer,Organic,23.29,2,3,8,1.8,30,0
+C10250,2025-01-02,66,France,Consumer,Organic,219.53,8,2,6,5.0,88,0
+C10106,2024-10-18,53,Germany,Enterprise,Organic,1405.21,21,3,,23.6,22,0
+C10086,2025-01-04,46,Germany,SMB,Paid Search,,7,3,9,5.9,31,0
+C10443,2023-04-28,64,United States,Consumer,Organic,169.68,7,0,9,14.7,15,0
+C10474,2023-11-02,55,Canada,Consumer,Social,45.76,5,0,6,9.3,66,0
+C10042,2023-01-27,24,Germany,Consumer,Social,33.6,13,0,10,12.5,94,0
+C10322,2024-04-06,45,Canada,Consumer,Organic,59.76,5,0,7,1.6,5,0
+C10073,2023-07-12,39,Brazil,Consumer,Paid Search,,14,1,8,0,222,1
+C10551,2024-04-11,28,United Kingdom,Consumer,Paid Search,,20,1,8,21.4,0,0
+C10465,2025-02-23,36,Germany,Enterprise,Email,722.74,4,2,8,13.6,42,0
+C10329,2023-09-02,60,United Kingdom,Enterprise,Paid Search,1377.38,9,2,4,1.4,34,1
+C10426,2023-12-06,70,Brazil,Consumer,Email,119.05,15,7,7,13.1,1,1
+C10288,2023-07-26,63,United Kingdom,SMB,Organic,100.25,14,4,,11.7,63,0
+C10244,2023-09-21,41,India,Consumer,Email,38.52,5,1,7,4.6,61,0
+C10189,2023-11-02,45,Canada,Consumer,Paid Search,51.26,1,3,8,6.7,20,0
+C10228,2023-08-24,43,India,Enterprise,Social,953.17,20,5,,10.8,8,1
+C10589,2024-02-24,42,United Kingdom,Consumer,Paid Search,29.26,13,3,6,11.5,84,0
+C10394,2024-03-24,,United States,Consumer,Email,62.86,10,2,5,3.2,161,0
+C10534,2024-02-28,23,France,Consumer,Referral,81.65,9,4,9,4.7,32,0
+C10012,2023-03-02,29,Brazil,Consumer,Paid Search,25.28,1,2,10,4.9,44,0
+C10451,2023-11-26,30,Brazil,Consumer,Paid Search,79.68,9,1,8,20.3,8,0
+C10114,2024-09-04,62,India,Consumer,Organic,107.87,7,0,7,15.9,109,1
+C10231,2023-09-17,35,France,Consumer,Social,168.91,4,3,6,0.4,29,0
+C10561,2024-10-27,25,Germany,Consumer,Referral,,6,4,7,13.2,74,0
+C10002,2025-06-01,42,Brazil,Consumer,Social,113.82,12,2,7,13.8,14,0
+C10279,2024-04-12,71,India,SMB,Organic,173.25,18,2,5,18.7,180,1
+C10485,2024-04-04,29,India,Consumer,Organic,441.82,3,1,10,17.1,39,0
+C10190,2025-03-03,29,Germany,Consumer,Organic,,10,0,8,16.4,30,0
+C10201,2024-04-15,47,Brazil,Consumer,Organic,156.23,12,0,,16.6,58,0
+C10372,2023-01-24,54,India,Enterprise,Organic,1706.85,30,0,8,21.3,10,0
+C10524,2023-05-29,39,Canada,Consumer,Paid Search,239.65,6,0,7,9.8,124,0
+C10008,2023-05-12,61,India,Enterprise,Social,1034.67,15,6,6,13.2,42,0
+C10195,2024-02-24,37,United Kingdom,SMB,Paid Search,138.41,24,0,6,11.6,0,0
+C10125,2023-03-20,38,Brazil,SMB,Paid Search,194.95,20,0,8,7.2,77,0
+C10259,2023-02-02,,,Consumer,Organic,49.43,16,2,6,16.2,53,0
+C10273,2024-10-02,38,Canada,Consumer,Paid Search,85.63,0,0,9,2.8,1,0
+C10359,2024-01-22,55,United States,Consumer,Email,63.85,8,1,6,5.4,38,0
+C10145,2023-01-03,68,France,Consumer,Paid Search,368.83,9,0,10,8.4,37,0
+C10247,2023-06-09,,United States,Enterprise,Organic,4967.01,15,3,7,20.6,7,0
+C10142,2025-04-16,24,Germany,Consumer,Paid Search,127.16,10,0,6,19.9,55,0
+C10287,2025-04-07,30,Canada,Consumer,Paid Search,148.45,7,3,8,16.3,87,0
+C10208,2023-05-29,22,United States,Consumer,Organic,107.76,8,1,,16.2,100,0
+C10113,2024-03-10,53,Canada,Consumer,Social,71.37,4,2,8,24.2,79,1
+C10047,2023-12-20,40,France,SMB,Paid Search,,11,2,8,21.0,46,0
+C10219,2025-01-13,56,Germany,SMB,Organic,313.24,23,4,9,16.7,126,1
+C10149,2024-07-30,19,United Kingdom,Enterprise,Organic,1274.4,14,3,7,0,52,0
+C10192,2024-12-04,27,Germany,Consumer,Paid Search,14.36,5,3,10,6.0,28,0
+C10241,2024-11-21,32,Canada,Consumer,Organic,73.2,0,5,8,16.0,17,0
+C10295,2024-08-29,59,United Kingdom,Consumer,Social,295.77,4,1,8,0.9,61,0
+C10499,2024-10-26,41,India,SMB,Organic,572.56,25,5,6,30.5,54,1
+C10135,2025-01-17,28,,Enterprise,Organic,,18,0,7,13.6,70,0
+C10051,2024-01-27,58,United States,Consumer,Social,127.64,4,1,6,5.1,60,0
+C10103,2023-03-22,41,Germany,Consumer,Email,,10,0,6,8.9,6,0
+C10537,2024-08-24,38,India,Consumer,Referral,53.15,6,0,5,14.1,17,0
+C10140,2024-05-21,45,India,Consumer,Paid Search,120.92,11,0,7,11.9,78,0
+C10154,2023-05-21,63,United States,SMB,Organic,224.58,19,0,5,19.4,113,0
+C10011,2023-07-07,,France,Consumer,Organic,60.99,17,3,8,8.5,58,0
+C10480,2023-08-16,43,United States,Consumer,Organic,35.02,13,0,7,8.1,23,0
+C10262,2023-12-12,61,India,SMB,Paid Search,290.09,9,7,6,17.0,79,0
+C10217,2024-07-12,37,Brazil,SMB,Referral,1078.9,6,5,5,8.1,7,1
+C10529,2025-03-14,66,Brazil,Consumer,Social,12.41,9,0,,21.2,20,0
+C10004,2024-08-03,64,United Kingdom,Consumer,Email,46.66,0,4,6,12.4,15,0
+C10159,2023-08-26,52,Germany,Consumer,Organic,,0,3,6,7.0,55,0
+C10439,2023-11-14,46,United Kingdom,SMB,Referral,921.34,21,4,7,15.4,69,0
+C10310,2024-06-26,62,France,SMB,Social,337.76,21,0,6,6.4,17,0
+C10479,2023-11-20,69,France,Consumer,Referral,78.78,6,1,8,13.4,43,1
+C10099,2025-01-12,63,Germany,Consumer,Referral,121.54,7,5,9,9.4,14,1
+C10200,2023-06-02,72,Canada,Consumer,Social,96.55,14,1,5,12.6,9,0
+C10532,2024-08-30,28,United States,Consumer,Social,51.1,12,3,6,6.2,15,0
+C10301,2024-08-19,19,Germany,Enterprise,Email,1418.0,23,0,10,16.8,189,1
+C10376,2023-05-16,54,France,Consumer,Social,41.13,4,4,9,16.9,31,0
+C10048,2024-10-29,28,Canada,Consumer,Referral,84.54,0,2,9,0.6,31,0
+C10077,2024-01-21,28,India,SMB,Organic,1558.38,20,4,5,16.6,14,0
+C10470,2025-05-18,29,Brazil,Consumer,Social,48.41,18,1,6,16.4,18,0
+C10309,2025-04-19,26,Canada,Consumer,Organic,33.51,1,2,10,5.9,14,0
+C10277,2024-10-27,42,India,Consumer,Paid Search,47.82,4,2,7,18.1,190,0
+C10425,2023-12-06,56,France,SMB,Social,357.55,15,3,10,19.8,132,0
+C10380,2023-05-05,44,Canada,Consumer,Email,11.62,12,3,9,12.4,67,0
+C10007,2025-03-08,52,Brazil,Consumer,Organic,272.12,5,2,4,26.4,90,0
+C10010,2025-04-06,45,United Kingdom,Consumer,Referral,58.0,2,3,5,13.3,61,0
+C10212,2024-07-03,44,,SMB,Paid Search,178.41,18,3,6,14.8,76,0
+C10375,2024-09-03,35,,SMB,Paid Search,109.25,30,3,6,12.2,51,0
+C10390,2024-03-08,55,United States,Consumer,Paid Search,,12,0,5,12.4,153,1
+C10360,2025-05-20,53,Brazil,SMB,Organic,207.36,14,4,8,1.8,174,0
+C10369,2025-03-19,21,Brazil,SMB,Social,243.33,18,0,7,0,22,0
+C10258,2024-09-27,34,Brazil,Consumer,Paid Search,68.66,18,1,8,20.9,79,0
+C10037,2023-10-31,33,,Consumer,Referral,68.05,7,1,8,11.7,19,0
+C10039,2025-03-05,52,Brazil,Consumer,Social,19.78,5,4,5,14.9,3,0
+C10516,2024-05-28,52,Brazil,SMB,Social,358.01,13,2,7,20.5,154,1
+C10441,2024-01-29,61,Canada,Enterprise,Paid Search,485.31,5,5,7,25.1,17,0
+C10138,2023-12-27,48,India,Consumer,Organic,171.62,6,0,7,9.1,7,0
+C10448,2023-09-15,25,Brazil,Consumer,Paid Search,167.72,17,1,6,19.7,118,0
+C10379,2023-06-22,66,Germany,Consumer,Organic,86.15,14,0,4,1.6,41,0
+C10572,2023-02-28,53,Germany,Consumer,Paid Search,108.89,0,3,7,12.7,22,0
+C10067,2024-08-04,57,Germany,Consumer,Referral,31.28,5,0,6,4.1,32,0
+C10205,2024-05-09,51,France,Consumer,Referral,110.11,9,1,6,3.0,21,0
+C10335,2023-10-23,68,United Kingdom,SMB,Paid Search,503.06,13,7,6,8.2,42,0
+C10193,2024-01-20,59,Canada,Consumer,Referral,47.34,26,4,6,2.3,1,0
+C10003,2024-09-15,59,Canada,Consumer,Social,21.95,11,3,9,10.3,44,0
+C10416,2024-05-20,42,Canada,Consumer,Organic,30.7,5,0,10,11.9,55,0
+C10063,2023-08-09,46,India,SMB,Social,298.36,13,4,7,12.6,30,0
+C10383,2025-02-13,46,India,Consumer,Paid Search,208.67,2,3,8,12.6,34,0
+C10139,2024-05-13,59,France,Consumer,Paid Search,142.35,11,1,8,16.0,11,0
+C10017,2024-03-28,54,Germany,Consumer,Organic,143.3,19,5,7,7.3,2,0
+C10126,2024-09-11,68,Brazil,Consumer,Organic,116.35,13,1,5,1.9,32,0
+C10352,2024-03-24,52,Canada,SMB,Organic,388.21,20,3,7,9.3,142,0
+C10395,2025-02-19,51,Germany,Consumer,Social,,11,3,7,7.7,12,0
+C10323,2025-02-18,53,India,Enterprise,Paid Search,1117.4,14,1,8,12.1,8,0
+C10235,2024-06-14,19,France,SMB,Paid Search,424.95,21,3,9,0,23,0
+C10024,2023-11-14,33,Brazil,SMB,Organic,477.83,33,3,5,3.3,33,0
+C10308,2024-06-24,21,France,SMB,Organic,264.26,25,5,8,17.8,277,0
+C10289,2024-04-30,70,Canada,Consumer,Paid Search,41.69,16,0,4,14.0,144,1
+C10533,2023-03-26,28,Canada,SMB,Organic,474.04,14,1,5,13.4,6,0
+C10043,2024-05-18,24,France,Enterprise,Social,1039.55,15,3,,17.1,37,0
+C10005,2025-02-12,22,India,Enterprise,Paid Search,1769.36,21,4,6,7.1,49,0
+C10583,2024-03-30,48,Germany,Consumer,Referral,38.0,3,0,5,16.0,4,0
+C10513,2023-10-04,,Canada,SMB,Paid Search,160.15,17,0,7,15.2,6,0
+C10104,2023-04-13,62,Germany,Consumer,Social,187.65,0,4,8,5.5,12,0
+C10545,2023-09-28,68,France,SMB,Organic,,5,0,,1.4,12,1
+C10036,2023-12-27,63,Canada,Consumer,Paid Search,78.91,9,5,6,21.6,165,0
+C10013,2024-05-03,51,United States,SMB,Organic,867.59,23,3,7,8.9,3,0
+C10254,2024-07-16,52,United States,SMB,Social,,15,4,9,14.3,199,1
+C10573,2023-03-05,34,Canada,Enterprise,Email,1060.06,9,1,8,0.1,23,0
+C10423,2025-01-12,58,Germany,Consumer,Paid Search,78.34,8,1,6,17.9,176,0
+C10339,2024-06-08,44,Canada,Consumer,Email,51.59,0,0,8,7.4,8,0
+C10382,2025-02-09,60,France,Consumer,Organic,49.05,11,0,10,3.8,50,0
+C10165,2024-05-06,53,Brazil,Enterprise,Social,1774.87,12,1,7,12.6,50,1
+C10576,2025-04-07,69,France,Consumer,Social,88.67,11,0,7,13.4,3,0
+C10234,2024-11-03,70,United States,Consumer,Organic,87.16,9,0,6,1.8,61,0
+C10405,2023-03-11,21,United States,Consumer,Paid Search,68.54,0,0,7,3.2,70,0
+C10160,2025-05-01,66,Brazil,SMB,Paid Search,224.59,18,6,9,20.1,6,1
+C10203,2025-04-29,59,United States,SMB,Paid Search,665.0,7,1,8,12.2,8,0
+C10370,2025-01-25,39,Canada,Consumer,Referral,80.57,16,3,5,2.0,8,0
+C10215,2024-04-15,64,,Consumer,Organic,69.2,18,3,5,7.7,14,0
+C10531,2023-11-22,52,Canada,SMB,Organic,195.01,16,1,9,17.2,27,0
+C10050,2023-04-11,67,Canada,Enterprise,Organic,3545.83,8,3,7,9.8,87,0
+C10064,2024-01-17,,United States,Consumer,Social,271.6,5,0,10,0,30,0
+C10361,2024-10-29,71,Germany,Consumer,Referral,27.51,1,3,,17.8,53,0
+C10341,2023-01-07,45,Brazil,Enterprise,Paid Search,1361.12,20,4,4,4.6,12,0
+C10092,2023-09-14,31,Germany,Consumer,Referral,118.86,11,3,5,9.3,10,0
+C10388,2023-11-05,68,India,SMB,Organic,296.13,20,2,8,19.9,182,0
+C10021,2024-06-07,26,Germany,SMB,Paid Search,236.51,16,5,10,11.2,42,0
+C10020,2023-12-03,36,Canada,Consumer,Organic,42.76,0,5,4,7.3,6,0
+C10132,2025-03-25,45,Brazil,SMB,Referral,400.37,15,3,8,17.1,26,0
+C10337,2025-01-26,53,Germany,Enterprise,Organic,2431.18,15,0,6,27.3,217,0
+C10112,2024-01-27,47,,Enterprise,Email,710.52,13,0,6,5.7,10,0
+C10211,2023-09-28,27,France,Consumer,Organic,278.19,9,0,8,6.1,85,0
+C10548,2024-03-17,32,India,Consumer,Organic,38.86,6,2,7,14.1,57,0
+C10170,2025-02-28,55,India,Enterprise,Paid Search,537.37,20,1,7,5.8,222,1
+C10226,2023-12-05,65,United Kingdom,Consumer,Paid Search,22.53,0,2,6,5.2,15,0
+C10419,2023-03-25,,France,Consumer,Organic,31.73,20,1,,16.9,3,0
+C10458,2023-11-12,19,Canada,Consumer,Paid Search,134.76,2,0,8,17.0,66,0
+C10315,2023-09-30,28,United States,Consumer,Social,,14,1,4,16.3,83,0
+C10046,2024-09-05,,United Kingdom,Consumer,Paid Search,116.83,17,3,8,5.9,85,0
+C10347,2023-05-14,24,Germany,SMB,Organic,224.64,17,2,6,11.7,12,1
+C10597,2025-01-14,23,Canada,SMB,Referral,216.42,15,4,5,10.0,67,0
+C10497,2023-03-18,29,India,Consumer,Referral,,2,1,6,8.0,0,0
+C10575,2024-02-01,68,India,SMB,Paid Search,273.64,14,0,8,13.3,52,0
+C10055,2025-04-03,26,Canada,SMB,Referral,308.01,17,0,6,1.6,27,0
+C10266,2024-09-08,19,Canada,SMB,Social,480.21,23,3,6,19.2,21,0
+C10408,2024-08-16,,Canada,Consumer,Referral,31.49,4,4,4,11.9,22,1
+C10590,2023-09-24,69,Canada,SMB,Organic,226.33,22,3,,10.0,55,0
+C10452,2023-06-18,65,Canada,Consumer,Paid Search,47.33,3,1,4,2.5,12,0
+C10400,2023-09-05,,India,Enterprise,Social,3363.97,19,2,8,13.5,54,0
+C10579,2024-12-16,47,United States,SMB,Email,434.56,22,3,8,12.2,26,0
+C10325,2023-08-24,,Canada,Consumer,Referral,48.41,8,4,8,25.0,4,0
+C10267,2023-10-24,69,United States,Consumer,Organic,74.21,14,3,9,13.2,4,0
+C10330,2024-12-08,40,Canada,Consumer,Organic,89.27,8,0,6,5.1,12,0
+C10062,2023-11-26,57,United States,Enterprise,Referral,702.25,11,0,7,4.3,50,0
+C10418,2024-10-27,,Canada,Enterprise,Social,1970.24,20,0,8,16.9,37,0
+C10220,2023-06-22,19,Germany,Consumer,Email,32.17,5,0,7,17.5,62,0
+C10519,2024-11-29,45,Germany,SMB,Paid Search,,23,0,6,4.1,74,0
+C10274,2024-10-02,62,Canada,Consumer,Social,56.97,17,6,8,7.6,42,0
+C10297,2023-12-26,49,United States,Consumer,Paid Search,80.68,8,0,8,13.3,93,0
+C10029,2023-06-19,72,Brazil,SMB,Paid Search,306.94,15,1,6,16.6,1,0
+C10240,2025-02-21,51,Germany,Consumer,Paid Search,62.03,6,1,8,3.4,42,0
+C10421,2024-03-28,22,United States,SMB,Email,1681.41,25,3,6,8.9,26,0
+C10500,2025-03-10,56,Brazil,SMB,Referral,218.8,22,0,4,6.9,13,0
+C10495,2023-04-12,23,Canada,Consumer,Paid Search,55.79,8,0,8,14.0,29,0
+C10131,2024-01-21,36,Brazil,Enterprise,Organic,1967.31,22,3,6,6.2,62,0
+C10407,2024-07-26,24,,Consumer,Organic,34.58,6,1,6,9.1,35,0
+C10355,2023-09-25,53,France,Consumer,Paid Search,24.53,0,0,9,12.5,135,0
+C10116,2023-06-02,38,Canada,Consumer,Paid Search,48.51,0,2,6,21.4,90,0
+C10326,2024-10-09,41,France,Consumer,Social,22.02,11,2,8,4.8,10,0
+C10475,2023-05-08,67,Brazil,Consumer,Referral,146.02,4,1,5,6.8,7,1
+C10180,2023-11-07,38,Germany,Consumer,Referral,52.5,7,1,8,8.2,201,0
+C10118,2023-05-01,66,United Kingdom,Consumer,Email,41.14,11,6,5,7.1,26,0
+C10435,2025-03-21,24,,Consumer,Paid Search,65.76,9,0,8,18.4,44,0
+C10253,2025-04-28,19,Germany,Enterprise,Referral,323.58,7,3,9,12.6,81,0
+C10333,2024-12-10,70,,Consumer,Referral,39.94,14,6,8,13.0,6,1
+C10457,2024-12-09,38,Brazil,Consumer,Paid Search,85.13,14,0,7,0,141,0
+C10429,2023-02-17,67,Canada,Consumer,Organic,99.7,0,1,7,13.0,87,0
+C10294,2023-11-23,36,India,Consumer,Paid Search,21.99,7,3,9,15.2,22,0
+C10115,2023-08-31,38,Canada,Consumer,Referral,,6,4,5,4.8,10,0
+C10224,2024-04-25,48,Brazil,Consumer,Paid Search,102.24,16,1,7,22.4,47,0
+C10098,2024-09-12,51,India,SMB,Paid Search,229.29,8,0,,6.4,39,0
+C10302,2023-11-22,64,India,Consumer,Paid Search,68.81,0,1,6,11.7,26,0
+C10492,2024-09-23,31,United Kingdom,Enterprise,Paid Search,947.68,14,1,6,17.9,39,0
+C10556,2024-09-30,,India,SMB,Email,3955.04,14,5,8,11.2,18,0
+C10365,2024-11-18,61,France,SMB,Referral,652.94,23,0,7,20.1,38,0
+C10401,2024-08-18,55,United Kingdom,Consumer,Referral,278.54,8,3,6,0,46,0
+C10501,2024-05-05,24,Germany,SMB,Organic,317.35,18,1,4,3.9,10,0
+C10496,2024-03-22,23,Canada,Consumer,Social,,18,1,8,15.9,188,1
+C10299,2023-11-30,54,India,Consumer,Social,37.86,5,4,5,4.8,49,0

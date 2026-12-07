@@ -66,6 +66,7 @@ sample_data/
 scripts/
   generate_sample_data.py
 tests/
+vercel.json
 ```
 
 ## Run locally
@@ -109,6 +110,25 @@ The free instance has 512 MB RAM and sleeps after inactivity, so the first
 request after a cold start takes a few seconds. Its filesystem is ephemeral:
 uploaded datasets disappear on redeploy. Use the **Use sample data** button to
 get started quickly.
+
+## Deploy on Vercel
+
+The app already has a static frontend (`frontend/`) and a FastAPI backend, so it
+can be imported into Vercel without build settings.
+
+1. Push this repository to GitHub.
+2. In Vercel: **Add New → Project → Import Git Repository**, select the
+   repository and press **Deploy**.
+3. Add `GEMINI_API_KEY` in **Settings → Environment Variables** if you want
+   model-backed answers, then redeploy. Without it the local analyst still
+   answers common questions.
+4. Open the generated `*.vercel.app` URL. `/docs` exposes the API.
+
+`vercel.json` sets a 60-second function duration and 1 GB of memory, which is
+enough for profiling and the agent's subprocess. When `VERCEL` is set, datasets
+and Matplotlib caches move to `/tmp`, because serverless filesystems are
+read-only elsewhere. Uploaded data does not persist between invocations, so use
+**Use sample data** for a repeatable demo.
 
 ## Configuration
 

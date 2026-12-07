@@ -6,11 +6,19 @@ The Gemini key stays on the server and is never sent to the browser.
 
 from __future__ import annotations
 
+import os
 from functools import lru_cache
 from pathlib import Path
 
 from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+def _default_data_dir() -> Path:
+    """Vercel functions are read-only apart from /tmp, so use it there."""
+    if os.getenv("VERCEL"):
+        return Path("/tmp/eda-data")
+    return Path("data")
 
 
 class Settings(BaseSettings):
@@ -23,7 +31,7 @@ class Settings(BaseSettings):
 
     app_name: str = "EDA Agent"
     app_version: str = "0.1.0"
-    data_dir: Path = Path("data")
+    data_dir: Path = _default_data_dir()
 
     analysis_timeout: int = 45
     max_retries: int = 1

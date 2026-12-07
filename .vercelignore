@@ -1,0 +1,11 @@
+# Local-only files that should not be uploaded to Vercel.
+.venv/
+venv/
+data/
+.pytest_cache/
+.ruff_cache/
+**/__pycache__/
+*.egg-info/
+tests/
+.env
+.env.local

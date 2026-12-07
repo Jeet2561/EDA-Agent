@@ -20,6 +20,8 @@ from pathlib import Path
 from typing import Any
 
 os.environ.setdefault("MPLBACKEND", "Agg")
+if os.getenv("VERCEL"):
+    os.environ.setdefault("MPLCONFIGDIR", "/tmp/matplotlib")
 
 import matplotlib  # noqa: E402
 

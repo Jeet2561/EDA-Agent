@@ -2,6 +2,13 @@
 
 from __future__ import annotations
 
+import os
+
+# Vercel functions are read-only apart from /tmp. Matplotlib needs a writable
+# cache directory before it is imported.
+if os.getenv("VERCEL"):
+    os.environ.setdefault("MPLCONFIGDIR", "/tmp/matplotlib")
+
 import logging
 from contextlib import asynccontextmanager
 from pathlib import Path

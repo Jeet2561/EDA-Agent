@@ -95,6 +95,21 @@ Open <http://127.0.0.1:8000>. The API documentation is at
 
 Click **Use sample data** to load the included e-commerce dataset.
 
+## Deploy on Render
+
+1. Push this repository to GitHub.
+2. In Render: **New → Blueprint**, select the repository, and apply
+   [`render.yaml`](render.yaml).
+3. Add `GEMINI_API_KEY` in **Environment** if you want model-backed answers.
+   Without it the local analyst still answers common questions.
+4. Wait for the build. The app is served at the Render URL; `/docs` exposes the
+   API.
+
+The free instance has 512 MB RAM and sleeps after inactivity, so the first
+request after a cold start takes a few seconds. Its filesystem is ephemeral:
+uploaded datasets disappear on redeploy. Use the **Use sample data** button to
+get started quickly.
+
 ## Configuration
 
 | Variable | Default | Description |

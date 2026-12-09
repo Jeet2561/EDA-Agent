@@ -19,6 +19,7 @@ const state = {
   preview: null,
   report: null,
   file: null,
+  gemini: false,
 };
 
 const el = {
@@ -101,6 +102,10 @@ function cell(value) {
 function setStatus(text, kind = "") {
   el.status.textContent = text;
   el.status.className = `status ${kind}`.trim();
+}
+
+function onlineStatus() {
+  return state.gemini ? "API online · Gemini ready" : "API online · local analyst";
 }
 
 function table(headers, rows) {
@@ -235,7 +240,7 @@ async function selectDataset(datasetId) {
     state.profile = profile;
     state.preview = preview;
     renderDataset();
-    setStatus("API online", "online");
+    setStatus(onlineStatus(), "online");
   } catch (error) {
     setStatus("Could not load dataset", "error");
     el.answer.hidden = false;
@@ -446,6 +451,10 @@ function renderCharts(charts) {
 function renderAnswer(result) {
   const mode = result.mode === "gemini" ? "Gemini" : "Local analysis";
   const modeClass = result.mode === "gemini" ? "" : " local";
+  const localNote =
+    result.mode === "local"
+      ? `<div class="local-note"><strong>Local analyst.</strong> Gemini is not configured on this deployment, so this reply uses the built-in fallback. Add <code>GEMINI_API_KEY</code> to enable conversational answers.</div>`
+      : "";
 
   const insights = result.insights.length
     ? `<ul class="plain">${result.insights
@@ -517,6 +526,7 @@ function renderAnswer(result) {
         <h2>${escapeHtml(result.question)}</h2>
         <span class="badge${modeClass}">${mode}</span>
       </div>
+      ${localNote}
       <p class="answer-summary">${escapeHtml(result.summary)}</p>
       ${insights}
       ${caveats}
@@ -615,7 +625,7 @@ async function uploadFile(file) {
       const dataset = await api("/api/datasets", { method: "POST", body: form });
       await loadDatasets(dataset.id);
     }
-    setStatus("API online", "online");
+    setStatus(onlineStatus(), "online");
   } catch (error) {
     setStatus("Upload failed", "error");
     window.alert(error.message);
@@ -714,7 +724,7 @@ function setupEvents() {
     try {
       const dataset = await api("/api/datasets/demo", { method: "POST" });
       await loadDatasets(dataset.id);
-      setStatus("API online", "online");
+      setStatus(onlineStatus(), "online");
     } catch (error) {
       setStatus("Could not load sample", "error");
       window.alert(error.message);
@@ -754,8 +764,9 @@ async function init() {
   setupSuggestions();
 
   try {
-    await api("/api/health");
-    setStatus("API online", "online");
+    const health = await api("/api/health");
+    state.gemini = Boolean(health && health.gemini);
+    setStatus(onlineStatus(), "online");
   } catch (error) {
     setStatus("API offline", "error");
     return;

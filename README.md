@@ -119,10 +119,37 @@ can be imported into Vercel without build settings.
 1. Push this repository to GitHub.
 2. In Vercel: **Add New → Project → Import Git Repository**, select the
    repository and press **Deploy**.
-3. Add `GEMINI_API_KEY` in **Settings → Environment Variables** if you want
-   model-backed answers, then redeploy. Without it the local analyst still
-   answers common questions.
+3. In **Settings → Environment Variables** add:
+   - `GEMINI_API_KEY` — your Gemini API key (Production).
+   - `VERCEL_SUPPORT_LARGE_FUNCTIONS` — `1` (Production).
+   Then open **Deployments → Redeploy** so the new variables reach the function.
 4. Open the generated `*.vercel.app` URL. `/docs` exposes the API.
+
+### Enable natural-language answers
+
+The Gemini integration is already implemented; adding `GEMINI_API_KEY` is the
+only step needed to switch from template findings to conversational answers.
+With the key present, Gemini plans the analysis, writes the pandas code, and
+explains the verified output in plain language. The API response reports
+`mode: "gemini"`; without a key it reports `mode: "local"`.
+
+The key stays server-side:
+
+- It is read only by the FastAPI process through `Settings`. It is never sent
+  to the browser, embedded in the JavaScript bundle, or returned by any route.
+  `GET /api/health` exposes only `{ "gemini": true|false }`.
+- Keep it out of git. `.env` is ignored by both `.gitignore` and
+  `.vercelignore`; use `.env.example` as the template with an empty value.
+- Vercel stores environment variables encrypted and injects them only into the
+  function runtime. Add the key for the Production environment (and Preview if
+  you use preview deployments), then redeploy.
+- Restrict the key to the Generative Language API and set a budget/quota in
+  Google AI Studio or Google Cloud. Because the ask endpoint is public, a quota
+  cap is the simplest protection against unexpected usage; add per-IP rate
+  limiting if the app is widely shared.
+- If the key is missing, invalid, rate-limited, or Gemini is unreachable, the
+  agent falls back to the local analyst and the UI labels the answer
+  **Local analysis**, so the app keeps working.
 
 `vercel.json` uses Vercel's `services` model: one `eda-agent` service runs the
 FastAPI app (`entrypoint: app.main:app`) and a catch-all rewrite sends every
@@ -161,7 +188,7 @@ curl.exe -F "file=@sample_data/ecommerce_customers.csv" `
 
 | Variable | Default | Description |
 | --- | --- | --- |
-| `GEMINI_API_KEY` | empty | Server-side Gemini key. |
+| `GEMINI_API_KEY` | empty | Server-side Gemini key; enables natural-language answers. |
 | `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini model name. |
 | `DATA_DIR` | `data` | Dataset and chart storage. |
 | `ANALYSIS_TIMEOUT` | `45` | Code execution timeout in seconds. |

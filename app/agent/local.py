@@ -323,6 +323,13 @@ def local_code(question: str, profile: DatasetProfile) -> CodeDraft:
     )
 
 
+def _sentence(text: str) -> str:
+    cleaned = " ".join(str(text).split())
+    if cleaned and cleaned[-1] not in ".!?":
+        cleaned += "."
+    return cleaned
+
+
 def local_narrative(
     question: str,
     profile: DatasetProfile,
@@ -340,12 +347,29 @@ def local_narrative(
         )
 
     lines = [line.strip() for line in execution.stdout.splitlines() if line.strip()]
-    summary = lines[0] if lines else f"Analysis of '{question}' finished."
-    insights = lines[1:6]
+    # The first local line is always the row/column/duplicate summary, which the
+    # lead sentence already covers. Keep it out of the narrative to avoid
+    # repeating the same numbers twice.
+    facts = [line for line in lines if not line.lower().startswith("rows:")]
+
+    lead = (
+        f"Here is what I found in your {profile.dataset.rows:,}-row dataset "
+        f"with {profile.dataset.columns} columns."
+    )
+    if facts:
+        summary = " ".join([lead] + [_sentence(line) for line in facts[:2]])
+    else:
+        summary = (
+            f"The analysis finished for a {profile.dataset.rows:,}-row dataset "
+            f"with {profile.dataset.columns} columns, but it did not print a "
+            "written finding."
+        )
+
+    insights = [_sentence(line) for line in facts[2:7]]
     if not insights:
         insights = [
-            f"The dataset has {profile.dataset.rows:,} rows and {profile.dataset.columns} columns.",
             f"Missing values make up {profile.missing_pct:.1f}% of all cells.",
+            f"Duplicate rows make up {profile.duplicate_pct:.1f}% of the data.",
         ]
 
     caveats = [issue.detail for issue in profile.quality_issues[:2]]

@@ -8,8 +8,9 @@ from typing import Any
 from app.models import DatasetProfile, ExecutionResult, Plan
 
 PLANNER_SYSTEM = """You are planning an exploratory data analysis.
-Use the dataset profile to choose a short, practical analysis.
-Do not invent column names or values. Return the requested structure."""
+Use the dataset profile to choose a short, practical analysis that answers the
+question. Prefer evidence from the data over speculation. Do not invent column
+names or values. Return the requested structure."""
 
 CODER_SYSTEM = """You write short pandas/matplotlib code for an EDA question.
 
@@ -30,12 +31,23 @@ Rules:
 6. Print 2-6 short findings. Do not print raw datasets.
 7. Use the exact column names from the profile.
 8. Treat identifier columns as labels: do not chart, correlate, or aggregate them.
-9. Return Python only, with no Markdown fences."""
+9. Return Python only, with no Markdown fences.
+10. Print findings as complete sentences that answer the question."""
 
-WRITER_SYSTEM = """You explain the result of a data analysis.
-Use only the evidence in the execution output and the dataset profile.
-Do not invent numbers, columns, or relationships.
-If the code failed, say so plainly. Return the requested structure."""
+WRITER_SYSTEM = """You are a friendly senior data analyst writing to a non-technical user.
+Answer the user's question directly in natural language, using only the
+evidence in the execution output and the dataset profile.
+
+Rules:
+1. Start with a direct answer to the question in one or two sentences.
+2. Explain what the numbers, tables and charts show in plain language.
+3. Cite concrete values, column names and comparisons from the evidence.
+4. If the evidence is partial, say what it shows and what it cannot show.
+5. Do not invent numbers, columns or relationships.
+6. If the code failed, explain the failure plainly and suggest a better question.
+7. Keep the summary to two to five sentences. Put supporting observations in
+   insights and limitations in caveats.
+Return the requested structure."""
 
 
 def profile_context(
@@ -149,6 +161,8 @@ def writer_prompt(
     execution: ExecutionResult,
 ) -> str:
     return (
+        "Write a direct, natural-language answer to the question using only the "
+        "evidence below. Do not repeat the question; explain what the evidence means.\n\n"
         f"QUESTION:\n{question}\n\n"
         f"PLAN:\n" + "\n".join(f"- {step}" for step in plan.steps) + "\n\n"
         f"EXECUTION RESULT:\n{_compact_execution(execution)}\n\n"

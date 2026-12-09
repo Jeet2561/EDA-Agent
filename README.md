@@ -189,7 +189,7 @@ curl.exe -F "file=@sample_data/ecommerce_customers.csv" `
 | Variable | Default | Description |
 | --- | --- | --- |
 | `GEMINI_API_KEY` | empty | Server-side Gemini key; enables natural-language answers. |
-| `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini model name. |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Gemini model name. |
 | `DATA_DIR` | `data` | Dataset and chart storage. |
 | `ANALYSIS_TIMEOUT` | `45` | Code execution timeout in seconds. |
 | `MAX_RETRIES` | `1` | Retry count after a failed script. |

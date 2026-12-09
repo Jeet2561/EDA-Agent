@@ -36,7 +36,7 @@ class Settings(BaseSettings):
     analysis_timeout: int = 45
     max_retries: int = 1
 
-    gemini_model: str = "gemini-2.5-flash"
+    gemini_model: str = "gemini-3.5-flash-lite"
     gemini_api_key: SecretStr | None = None
 
     @property

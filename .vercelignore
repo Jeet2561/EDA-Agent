@@ -9,3 +9,5 @@ data/
 tests/
 .env
 .env.local
+# Local scratch copy of another project; not part of this app.
+ddos-sentinel/

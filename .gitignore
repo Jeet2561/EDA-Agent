@@ -17,6 +17,9 @@ htmlcov/
 data/
 !data/.gitkeep
 
+# Local scratch copy of another project (kept out of this repository)
+ddos-sentinel/
+
 # OS / editors
 .DS_Store
 Thumbs.db

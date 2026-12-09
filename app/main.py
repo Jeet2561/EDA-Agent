@@ -29,6 +29,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 FRONTEND = Path(__file__).resolve().parents[1] / "frontend"
+DEMO_DATASET = Path(__file__).resolve().parents[1] / "sample_data" / "ecommerce_customers.csv"
 
 
 def create_app(config: Settings | None = None) -> FastAPI:
@@ -37,7 +38,7 @@ def create_app(config: Settings | None = None) -> FastAPI:
     @asynccontextmanager
     async def lifespan(application: FastAPI):
         app_settings.datasets_dir.mkdir(parents=True, exist_ok=True)
-        store = DatasetStore(app_settings.datasets_dir)
+        store = DatasetStore(app_settings.datasets_dir, demo_source=DEMO_DATASET)
         agent = EDAAgent(store, app_settings)
 
         application.state.store = store

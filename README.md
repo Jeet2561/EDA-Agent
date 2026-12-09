@@ -124,11 +124,38 @@ can be imported into Vercel without build settings.
    answers common questions.
 4. Open the generated `*.vercel.app` URL. `/docs` exposes the API.
 
-`vercel.json` sets a 60-second function duration and 1 GB of memory, which is
-enough for profiling and the agent's subprocess. When `VERCEL` is set, datasets
-and Matplotlib caches move to `/tmp`, because serverless filesystems are
-read-only elsewhere. Uploaded data does not persist between invocations, so use
-**Use sample data** for a repeatable demo.
+`vercel.json` uses Vercel's `services` model: one `eda-agent` service runs the
+FastAPI app (`entrypoint: app.main:app`) and a catch-all rewrite sends every
+request to it. No framework preset or build command is needed in the dashboard.
+
+Before the first deploy, add `VERCEL_SUPPORT_LARGE_FUNCTIONS=1` in **Settings →
+Environment Variables**. The service installs the full `requirements.txt`
+(pandas, matplotlib, seaborn, LangChain, LangGraph), and this flag lets that
+scientific stack fit in one function bundle.
+
+Serverless behaviour:
+
+- When `VERCEL` is set, datasets and Matplotlib caches move to `/tmp`, because
+  the rest of the filesystem is read-only.
+- `/tmp` is per invocation, so state cannot be shared between requests. The
+  bundled demo is recreated on demand under the stable id `d3f0d3f0d3f0`; call
+  `POST /api/datasets/demo` (the **Use sample data** button) and it works in any
+  invocation.
+- The dashboard keeps your uploaded file in the browser and re-sends it to
+  `/api/stateless/profile`, `/api/stateless/ask` and `/api/stateless/report`.
+  Each endpoint uploads, profiles or analyses, and responds within a single
+  invocation, so hosted uploads do not require a persistent disk.
+- Request bodies are capped at about 4.5 MB. Keep hosted uploads small. The
+  bundled sample is enough to exercise the full flow.
+- Locally and on Render, the stateful `/api/datasets/...` routes remain the
+  default and datasets persist on disk.
+
+Example of the hosted upload flow:
+
+```powershell
+curl.exe -F "file=@sample_data/ecommerce_customers.csv" `
+  https://<your-app>.vercel.app/api/stateless/profile
+```
 
 ## Configuration
 
@@ -156,6 +183,9 @@ The browser never receives the Gemini key. It is only read by the backend.
 | `POST` | `/api/datasets/{id}/ask` | Ask a question. |
 | `POST` | `/api/datasets/{id}/report` | Generate a Markdown report. |
 | `DELETE` | `/api/datasets/{id}` | Delete a dataset. |
+| `POST` | `/api/stateless/profile` | Upload, profile and preview in one request. |
+| `POST` | `/api/stateless/ask` | Upload a file and ask a question in one request. |
+| `POST` | `/api/stateless/report` | Upload a file and build the report in one request. |
 
 Example:
 
@@ -182,8 +212,8 @@ the LangGraph path with a fake structured model.
 - Generated code is untrusted. Imports and direct file access are blocked, and
   the code runs in a separate process with a timeout. This is suitable for a
   local demo, not a hardened public sandbox.
-- Uploads are streamed to disk, so there is no fixed file-size or row limit.
-  The practical limit is the disk and memory available on the host.
+- Uploads are streamed to disk, so there is no fixed file-size or row limit
+  locally. Hosted Vercel requests are capped at about 4.5 MB.
 - Uploaded datasets are stored as CSV under `data/datasets/<id>/`.
 - Overview charts are returned as Plotly JSON and rendered by the browser.
 - Agent charts are PNG files stored under the dataset's analysis folder.

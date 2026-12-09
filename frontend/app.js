@@ -8,12 +8,17 @@ const PLOT_CONFIG = {
   scrollZoom: false,
 };
 
+// Deployed instances have an ephemeral filesystem, so hosted uploads are sent
+// again with every analysis request instead of relying on server-side state.
+const HOSTED = !["localhost", "127.0.0.1"].includes(window.location.hostname);
+
 const state = {
   datasets: [],
   activeId: null,
   profile: null,
   preview: null,
   report: null,
+  file: null,
 };
 
 const el = {
@@ -153,10 +158,7 @@ function resetAnalysis() {
   state.report = null;
 }
 
-async function loadDatasets(preferredId = null) {
-  state.datasets = await api("/api/datasets");
-  const ids = state.datasets.map((dataset) => dataset.id);
-
+function renderDatasetList() {
   el.datasetList.innerHTML = state.datasets
     .map(
       (dataset) => `
@@ -171,6 +173,26 @@ async function loadDatasets(preferredId = null) {
 
   el.datasetEmpty.hidden = state.datasets.length > 0;
   el.datasetList.hidden = state.datasets.length === 0;
+}
+
+async function loadDatasets(preferredId = null) {
+  state.datasets = await api("/api/datasets");
+  const ids = state.datasets.map((dataset) => dataset.id);
+
+  // On serverless hosts the list call can hit a different instance than the
+  // one that created the dataset. Fetch the preferred dataset directly so the
+  // bundled demo still opens.
+  if (preferredId && !ids.includes(preferredId)) {
+    try {
+      const dataset = await api(`/api/datasets/${preferredId}`);
+      state.datasets.unshift(dataset);
+      ids.unshift(dataset.id);
+    } catch (error) {
+      // Fall back to the listed datasets.
+    }
+  }
+
+  renderDatasetList();
 
   if (!ids.length) {
     showEmpty();
@@ -189,6 +211,12 @@ async function loadDatasets(preferredId = null) {
 
 async function selectDataset(datasetId) {
   if (!datasetId) return;
+  if (HOSTED && state.file && datasetId === state.activeId && state.profile) {
+    showWorkspace();
+    renderDataset();
+    return;
+  }
+  state.file = null;
   state.activeId = datasetId;
 
   el.datasetList.querySelectorAll(".dataset-item").forEach((button) => {
@@ -511,11 +539,19 @@ async function askQuestion() {
   el.answer.innerHTML = `<div class="panel muted"><span class="spinner"></span>Running the analysis...</div>`;
 
   try {
-    const result = await api(`/api/datasets/${state.activeId}/ask`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ question }),
-    });
+    let result;
+    if (HOSTED && state.file) {
+      const form = new FormData();
+      form.append("file", state.file);
+      form.append("question", question);
+      result = await api("/api/stateless/ask", { method: "POST", body: form });
+    } else {
+      result = await api(`/api/datasets/${state.activeId}/ask`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question }),
+      });
+    }
     renderAnswer(result);
   } catch (error) {
     el.answer.innerHTML = `<div class="error-box">${escapeHtml(error.message)}</div>`;
@@ -561,8 +597,24 @@ async function uploadFile(file) {
   el.fileInput.disabled = true;
   setStatus(`Uploading ${file.name}...`);
   try {
-    const dataset = await api("/api/datasets", { method: "POST", body: form });
-    await loadDatasets(dataset.id);
+    if (HOSTED) {
+      const result = await api("/api/stateless/profile", {
+        method: "POST",
+        body: form,
+      });
+      state.file = file;
+      state.datasets = [result.dataset];
+      state.activeId = result.dataset.id;
+      state.profile = result.profile;
+      state.preview = result.preview;
+      renderDatasetList();
+      showWorkspace();
+      resetAnalysis();
+      renderDataset();
+    } else {
+      const dataset = await api("/api/datasets", { method: "POST", body: form });
+      await loadDatasets(dataset.id);
+    }
     setStatus("API online", "online");
   } catch (error) {
     setStatus("Upload failed", "error");
@@ -582,9 +634,16 @@ async function generateReport() {
   el.reportOutput.hidden = true;
 
   try {
-    const result = await api(`/api/datasets/${state.activeId}/report`, {
-      method: "POST",
-    });
+    let result;
+    if (HOSTED && state.file) {
+      const form = new FormData();
+      form.append("file", state.file);
+      result = await api("/api/stateless/report", { method: "POST", body: form });
+    } else {
+      result = await api(`/api/datasets/${state.activeId}/report`, {
+        method: "POST",
+      });
+    }
     state.report = result.markdown;
     el.reportOutput.textContent = result.markdown;
     el.reportOutput.hidden = false;
@@ -669,9 +728,17 @@ function setupEvents() {
     if (!window.confirm("Delete this dataset and its charts?")) return;
 
     try {
-      await api(`/api/datasets/${state.activeId}`, { method: "DELETE" });
-      state.activeId = null;
-      await loadDatasets();
+      if (HOSTED) {
+        state.file = null;
+        state.activeId = null;
+        state.datasets = [];
+        renderDatasetList();
+        showEmpty();
+      } else {
+        await api(`/api/datasets/${state.activeId}`, { method: "DELETE" });
+        state.activeId = null;
+        await loadDatasets();
+      }
     } catch (error) {
       window.alert(error.message);
     }

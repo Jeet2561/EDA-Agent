@@ -142,7 +142,15 @@ def run_code(
     env = os.environ.copy()
     env["MPLBACKEND"] = "Agg"
     env["PYTHONIOENCODING"] = "utf-8"
-    env["PYTHONPATH"] = str(PROJECT_ROOT) + os.pathsep + env.get("PYTHONPATH", "")
+    # Serverless runtimes can inject dependency locations at runtime instead of
+    # through PYTHONPATH. Forward the parent's import path so the child process
+    # sees exactly the same packages (pandas, matplotlib, seaborn, ...).
+    search_path = [str(PROJECT_ROOT)]
+    search_path.extend(path for path in sys.path if path)
+    existing_path = env.get("PYTHONPATH")
+    if existing_path:
+        search_path.append(existing_path)
+    env["PYTHONPATH"] = os.pathsep.join(dict.fromkeys(search_path))
 
     started = time.perf_counter()
     try:

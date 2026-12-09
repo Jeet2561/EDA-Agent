@@ -19,6 +19,9 @@ from app.profiling import PROFILE_VERSION, build_profile
 
 DATASET_ID = re.compile(r"^[a-f0-9]{12}$")
 ANALYSIS_ID = re.compile(r"^[a-f0-9]{12}$")
+# Stable id for the bundled demo. It is recreated lazily in every serverless
+# invocation, so the hosted demo never depends on /tmp surviving between calls.
+DEMO_ID = "d3f0d3f0d3f0"
 SAFE_FILENAME = re.compile(r"^[A-Za-z0-9._-]+$")
 SUPPORTED_EXTENSIONS = {".csv", ".tsv", ".xlsx", ".xls", ".json", ".parquet"}
 
@@ -107,9 +110,10 @@ def _read_file(path: Path, suffix: str) -> pd.DataFrame:
 
 
 class DatasetStore:
-    def __init__(self, root: Path) -> None:
+    def __init__(self, root: Path, demo_source: Path | None = None) -> None:
         self.root = Path(root)
         self.root.mkdir(parents=True, exist_ok=True)
+        self.demo_source = Path(demo_source) if demo_source else None
         self.lock = threading.RLock()
 
     # -- lookups ----------------------------------------------------------
@@ -120,10 +124,52 @@ class DatasetStore:
         return self.root / dataset_id
 
     def _require(self, dataset_id: str) -> Path:
+        if dataset_id == DEMO_ID:
+            self.ensure_demo()
         directory = self._dataset_dir(dataset_id)
         if not directory.exists():
             raise DatasetNotFound("Dataset was not found.")
         return directory
+
+    # -- bundled demo -----------------------------------------------------
+
+    def ensure_demo(self) -> Dataset:
+        """Materialise the bundled demo in this process, reusing it if present.
+
+        Serverless platforms give each invocation its own ``/tmp``, so the demo
+        is recreated on demand instead of relying on a previous request.
+        """
+
+        if self.demo_source is None or not self.demo_source.exists():
+            raise DatasetNotFound("Demo dataset is missing.")
+
+        directory = self.root / DEMO_ID
+        meta = directory / "dataset.json"
+        if meta.exists():
+            try:
+                return Dataset.model_validate_json(meta.read_text(encoding="utf-8"))
+            except Exception:
+                pass
+
+        with self.lock:
+            if meta.exists():
+                try:
+                    return Dataset.model_validate_json(meta.read_text(encoding="utf-8"))
+                except Exception:
+                    shutil.rmtree(directory, ignore_errors=True)
+
+            directory.mkdir(parents=True, exist_ok=True)
+            suffix = self.demo_source.suffix.lower()
+            source = directory / f"source{suffix}"
+            source.write_bytes(self.demo_source.read_bytes())
+            return self._finish(
+                DEMO_ID,
+                directory,
+                source,
+                self.demo_source.name,
+                suffix,
+                source.stat().st_size,
+            )
 
     # -- create / read / delete ------------------------------------------
 

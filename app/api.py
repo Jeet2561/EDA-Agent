@@ -6,7 +6,7 @@ import logging
 import mimetypes
 from pathlib import Path
 
-from fastapi import APIRouter, Depends, File, HTTPException, Query, Request, UploadFile
+from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, UploadFile
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse
 
@@ -27,7 +27,6 @@ from app.store import DatasetNotFound, DatasetStore, UploadError
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/api")
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DEMO_FILE = PROJECT_ROOT / "sample_data" / "ecommerce_customers.csv"
 
 DEFAULT_REPORT_QUESTION = (
     "Give me a complete EDA overview, including data quality, distributions, "
@@ -84,10 +83,79 @@ async def upload_dataset(
     tags=["datasets"],
 )
 def load_demo(store: DatasetStore = Depends(get_store)) -> Dataset:
-    if not DEMO_FILE.exists():
-        raise HTTPException(status_code=404, detail="Demo dataset is missing.")
     try:
-        return store.create(DEMO_FILE.name, DEMO_FILE.read_bytes())
+        return store.ensure_demo()
+    except DatasetNotFound as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    except UploadError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+def _question(value: str) -> str:
+    cleaned = value.strip()
+    if not cleaned:
+        raise HTTPException(status_code=400, detail="Please enter a question.")
+    return cleaned[:500]
+
+
+@router.post("/stateless/profile", tags=["analysis"])
+async def stateless_profile(
+    file: UploadFile = File(...),
+    store: DatasetStore = Depends(get_store),
+) -> dict:
+    """Upload, profile and preview in one request.
+
+    Vercel gives each invocation its own ``/tmp``, so a follow-up request may
+    never see a previously uploaded file. This endpoint keeps the whole flow
+    inside one invocation for hosted deployments.
+    """
+
+    try:
+        dataset = await run_in_threadpool(
+            store.create,
+            file.filename or "dataset.csv",
+            await file.read(),
+        )
+        profile = await run_in_threadpool(store.get_profile, dataset.id)
+        preview = await run_in_threadpool(store.preview, dataset.id, 50)
+    except UploadError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    return {"dataset": dataset, "profile": profile, "preview": preview}
+
+
+@router.post("/stateless/ask", response_model=Answer, tags=["analysis"])
+async def stateless_ask(
+    file: UploadFile = File(...),
+    question: str = Form(...),
+    store: DatasetStore = Depends(get_store),
+    agent: EDAAgent = Depends(get_agent),
+) -> Answer:
+    try:
+        dataset = await run_in_threadpool(
+            store.create,
+            file.filename or "dataset.csv",
+            await file.read(),
+        )
+        return await run_in_threadpool(agent.ask, dataset.id, _question(question))
+    except UploadError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@router.post("/stateless/report", response_model=ReportResponse, tags=["analysis"])
+async def stateless_report(
+    file: UploadFile = File(...),
+    store: DatasetStore = Depends(get_store),
+    agent: EDAAgent = Depends(get_agent),
+) -> ReportResponse:
+    try:
+        dataset = await run_in_threadpool(
+            store.create,
+            file.filename or "dataset.csv",
+            await file.read(),
+        )
+        profile = await run_in_threadpool(store.get_profile, dataset.id)
+        answer = await run_in_threadpool(agent.ask, dataset.id, DEFAULT_REPORT_QUESTION)
+        return ReportResponse(markdown=build_report(profile, answer))
     except UploadError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
 
